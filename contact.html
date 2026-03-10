@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بنا - لوفينغ هومز</title>
+    <meta name="description" content="تواصل مع فندق لوفينغ هومز للكلاب في هونج كونج للاستفسار والحجز">
+    
+    <link rel="icon" type="image/png" href="images/dog-icon.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="accessibility-bar">
+        <div class="container">
+            <div class="accessibility-controls">
+                <span>حجم الخط:</span>
+                <button id="increase-font">+</button>
+                <button id="decrease-font">-</button>
+                <button id="reset-font">إعادة</button>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="images/logo.png" alt="لوفينغ هومز">
+                </div>
+                <nav>
+                    <ul class="nav-menu">
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="services.html">الخدمات</a></li>
+                        <li><a href="packages.html">الباقات</a></li>
+                        <li><a href="contact.html" class="active">اتصل بنا</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>احجز الآن</h1>
+            <p>املأ النموذج التالي لحجز مكان لكلبك العزيز</p>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="booking-grid">
+                <!-- نموذج الحجز -->
+                <div class="booking-form-container">
+                    <h2><i class="fas fa-paw"></i> معلومات الحجز</h2>
+                    
+                    <form id="bookingForm" class="booking-form">
+                        <!-- معلومات صاحب الكلب -->
+                        <div class="form-section">
+                            <h3>معلومات صاحب الكلب</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="ownerName">الاسم الكامل *</label>
+                                    <input type="text" id="ownerName" name="ownerName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="ownerPhone">رقم الهاتف *</label>
+                                    <input type="tel" id="ownerPhone" name="ownerPhone" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="ownerEmail">البريد الإلكتروني *</label>
+                                    <input type="email" id="ownerEmail" name="ownerEmail" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="ownerAddress">العنوان</label>
+                                    <input type="text" id="ownerAddress" name="ownerAddress">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- معلومات الكلب -->
+                        <div class="form-section">
+                            <h3><i class="fas fa-dog"></i> معلومات الكلب</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="dogName">اسم الكلب *</label>
+                                    <input type="text" id="dogName" name="dogName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="dogAge">عمر الكلب *</label>
+                                    <select id="dogAge" name="dogAge" required>
+                                        <option value="">اختر العمر</option>
+                                        <option value="0-1">أقل من سنة</option>
+                                        <option value="1-3">1 - 3 سنوات</option>
+                                        <option value="3-7">3 - 7 سنوات</option>
+                                        <option value="7+">أكثر من 7 سنوات</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="dogBreed">نوع الكلب (السلالة) *</label>
+                                    <input type="text" id="dogBreed" name="dogBreed" required placeholder="مثال: جيرمن شيبرد">
+                                </div>
+                                <div class="form-group">
+                                    <label for="dogSize">حجم الكلب *</label>
+                                    <select id="dogSize" name="dogSize" required>
+                                        <option value="">اختر الحجم</option>
+                                        <option value="small">صغير</option>
+                                        <option value="medium">متوسط</option>
+                                        <option value="large">كبير</option>
+                                        <option value="xlarge">كبير جداً</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="dogGender">جنس الكلب *</label>
+                                <div class="radio-group">
+                                    <label>
+                                        <input type="radio" name="dogGender" value="male" required> ذكر
+                                    </label>
+                                    <label>
+                                        <input type="radio" name="dogGender" value="female" required> أنثى
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="specialNeeds">احتياجات خاصة أو ملاحظات</label>
+                                <textarea id="specialNeeds" name="specialNeeds" rows="3" placeholder="هل يعاني الكلب من أي مشاكل صحية؟ هل لديه احتياجات خاصة؟"></textarea>
+                            </div>
+                        </div>
+
+                        <!-- تفاصيل الحجز -->
+                        <div class="form-section">
+                            <h3><i class="fas fa-calendar-alt"></i> تفاصيل الحجز</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="checkIn">تاريخ الوصول *</label>
+                                    <input type="date" id="checkIn" name="checkIn" required min="2024-01-01">
+                                </div>
+                                <div class="form-group">
+                                    <label for="checkOut">تاريخ المغادرة *</label>
+                                    <input type="date" id="checkOut" name="checkOut" required min="2024-01-01">
+                                </div>
+                            </div>
+                            
+                            <!-- اختيار الباقة -->
+                            <div class="form-group">
+                                <label for="selectedPackage">الباقة المطلوبة *</label>
+                                <select id="selectedPackage" name="selectedPackage" required>
+                                    <option value="">-- اختر الباقة --</option>
+                                    <option value="daily">الباقة اليومية - المشي مرتين</option>
+                                    <option value="classic">الباقة الكلاسيكية - المشي 3 مرات + حلاقة</option>
+                                    <option value="premium">الباقة المميزة - المشي 4 مرات + صور يومية</option>
+                                    <option value="custom">باقة مخصصة (سنتواصل معك)</option>
+                                </select>
+                            </div>
+
+                            <!-- خدمات إضافية (تظهر حسب الباقة) -->
+                            <div id="additionalServices" class="additional-services" style="display: none;">
+                                <h4>خدمات إضافية</h4>
+                                <div class="checkbox-group">
+                                    <label>
+                                        <input type="checkbox" name="extraService" value="bath"> استحمام إضافي (+$15)
+                                    </label>
+                                    <label>
+                                        <input type="checkbox" name="extraService" value="training"> جلسة تدريب (+$25)
+                                    </label>
+                                    <label>
+                                        <input type="checkbox" name="extraService" value="vet"> فحص بيطري (+$30)
+                                    </label>
+                                    <label>
+                                        <input type="checkbox" name="extraService" value="photo"> جلسة تصوير احترافية (+$20)
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- ملخص الحجز -->
+                        <div class="booking-summary" id="bookingSummary" style="display: none;">
+                            <h3>ملخص الحجز</h3>
+                            <div class="summary-content">
+                                <p><strong>صاحب الكلب:</strong> <span id="summaryOwner"></span></p>
+                                <p><strong>الكلب:</strong> <span id="summaryDog"></span></p>
+                                <p><strong>السلالة:</strong> <span id="summaryBreed"></span></p>
+                                <p><strong>العمر:</strong> <span id="summaryAge"></span></p>
+                                <p><strong>مدة الإقامة:</strong> <span id="summaryDuration"></span> يوم</p>
+                                <p><strong>الباقة:</strong> <span id="summaryPackage"></span></p>
+                                <p><strong>السعر التقديري:</strong> <span id="summaryPrice"></span></p>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-large">
+                            <i class="fas fa-paper-plane"></i> تأكيد الحجز
+                        </button>
+                    </form>
+
+                    <div id="bookingMessage" class="booking-message"></div>
+                </div>
+
+                <!-- معلومات الاتصال الجانبية -->
+                <div class="contact-info-sidebar">
+                    <div class="info-card">
+                        <h3>معلومات الاتصال</h3>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>الهاتف</h4>
+                                <p>+852 XXXX XXXX</p>
+                                <p class="small">متاح 24/7</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>البريد الإلكتروني</h4>
+                                <p>bookings@lovinghomes.com</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>العنوان</h4>
+                                <p>هونج كونج</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>ساعات العمل</h4>
+                                <p>24 ساعة - 7 أيام</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>أسعار الباقات</h3>
+                        <ul class="price-list">
+                            <li><span>الباقة اليومية:</span> $XX/يوم</li>
+                            <li><span>الباقة الكلاسيكية:</span> $XX/يوم</li>
+                            <li><span>الباقة المميزة:</span> $XX/يوم</li>
+                        </ul>
+                        <p class="note">* الأسعار قابلة للتغيير حسب الخدمات الإضافية</p>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>ماذا بعد الحجز؟</h3>
+                        <ol class="steps-list">
+                            <li>سنؤكد حجزك خلال 24 ساعة</li>
+                            <li>يمكنك زيارة المكان قبل الحجز</li>
+                            <li>أحضر ألعاب كلبك المفضلة</li>
+                            <li>أحضر الطعام الخاص إذا كان لديه نظام غذائي خاص</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <!-- نفس الفوتر من قبل -->
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
